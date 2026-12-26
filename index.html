@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Halifax Emergency Access Explorer</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <meta name="description" content="How long until the first fire crew reaches you in Halifax, and what changes after hours? Modelled from station staffing, civic addresses, census blocks and the road network.">
+  <link rel="canonical" href="https://sagarbhandari.name.np/halifax-emergency-access-explorer/">
+  <meta property="og:title" content="Halifax Emergency Access Explorer">
+  <meta property="og:description" content="How long until the first fire crew reaches you, and what changes when the weekday crews go off duty? Test real staffing decisions on the map.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sagarbhandari.name.np/halifax-emergency-access-explorer/">
+  <meta property="og:site_name" content="Sagar Bhandari">
+  <meta property="og:image" content="https://sagarbhandari.name.np/halifax-emergency-access-explorer/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sagarbhandari.name.np/halifax-emergency-access-explorer/img/og-image.jpg">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"Sagar Bhandari","url":"https://sagarbhandari.name.np/"}
+  </script>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#community-card">Skip the map and go to the community table</a>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Halifax open data · 2021 Census · OpenStreetMap roads</p>
+      <h1>Halifax Emergency Access Explorer</h1>
+      <p class="subtitle">How long until the first fire crew reaches your street, and what changes when the weekday crews go off duty at 5:30 p.m.?</p>
+    </div>
+    <div class="feed-card">
+      <strong>A planning model, not dispatch data</strong>
+      Estimates from station staffing and road speeds. Not official HRM or EHS response times.
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="map-card" aria-label="Interactive map">
+      <div class="controls">
+        <div class="control-group" role="group" aria-label="Time of day">
+          <button data-time="day" aria-pressed="true">Weekdays 7:00–5:30</button>
+          <button data-time="eve" aria-pressed="false">Evenings &amp; weekends</button>
+          <button data-time="late" aria-pressed="false">Midnight–7 a.m.</button>
+        </div>
+        <select id="community-select" aria-label="Go to a community"></select>
+        <button id="locate" class="ghost">Use my location</button>
+        <div class="control-group" role="group" aria-label="Map view">
+          <button data-view="crew" aria-pressed="true">First fire crew</button>
+          <button data-view="added" aria-pressed="false">After-hours wait</button>
+          <button data-view="change" aria-pressed="false">Effect of a change</button>
+          <button data-view="er" aria-pressed="false">Open ERs</button>
+          <button data-view="qeii" aria-pressed="false">QEII drive</button>
+        </div>
+        <div class="toggle-group" role="group" aria-label="Map layers">
+          <label class="toggle"><input type="checkbox" id="show-stations" checked> Stations</label>
+          <label class="toggle"><input type="checkbox" id="show-older"> 65+ areas</label>
+        </div>
+        <div class="control-group" role="group" aria-label="Harbour bridges" id="bridge-group" hidden>
+          <button data-bridge="open" aria-pressed="true">Bridges open</button>
+          <button data-bridge="macdonald" aria-pressed="false">Macdonald closed</button>
+          <button data-bridge="mackay" aria-pressed="false">MacKay closed</button>
+          <button data-bridge="both" aria-pressed="false">Both closed</button>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <div id="map" role="application" aria-label="Map of modelled emergency access. The same results are in the community table below."></div>
+        <div class="legend" id="legend" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <aside class="panel" aria-label="Details and scenarios">
+      <div id="place" aria-live="polite"><h2>Loading…</h2></div>
+      <div id="lab"></div>
+    </aside>
+  </main>
+
+  <section class="findings" id="findings" aria-label="Headline findings"></section>
+
+  <section class="card" id="next-card">
+    <h2>Which station should be next to get a 24/7 crew?</h2>
+    <p class="muted" id="next-intro"></p>
+    <div id="next-chart"></div>
+    <p class="muted small" id="next-note"></p>
+  </section>
+
+  <div class="two-up">
+    <section class="card" id="score-card">
+      <h2>Why the scorecard can hold steady while the wait grows</h2>
+      <p class="muted" id="score-intro"></p>
+      <div id="score-table"></div>
+    </section>
+    <section class="card" id="bridge-card">
+      <h2>If a harbour bridge closes</h2>
+      <p class="muted" id="bridge-intro"></p>
+      <div id="bridge-chart"></div>
+    </section>
+  </div>
+
+  <section class="card" id="community-card" tabindex="-1">
+    <h2>Every community, day and night</h2>
+    <p class="muted">Average modelled minutes from the 911 call to the first crew, weighted by where people live. Select a name to see it on the map.</p>
+    <div class="table-tools">
+      <input type="search" id="community-filter" placeholder="Filter communities" aria-label="Filter communities">
+      <label class="toggle"><input type="checkbox" id="small-places"> Include places under 500 people</label>
+    </div>
+    <div class="table-wrap"><table id="community-table"></table></div>
+    <button id="more-rows" class="ghost">Show all</button>
+  </section>
+
+  <section class="card" id="check-card">
+    <h2>Does the model hold up?</h2>
+    <p class="muted">Road speeds were not adjusted to improve these results.</p>
+    <div class="check-grid" id="checks"></div>
+  </section>
+
+  <section class="card methodology">
+    <h2>How this works</h2>
+    <div class="method-grid" id="methods"></div>
+  </section>
+
+  <footer>
+    <p>Built by Sagar Bhandari. Illustrative planning analysis. Not official HRM, Halifax Regional Fire &amp; Emergency or EHS information, and not endorsed by them. In an emergency, call 911.</p>
+    <p>Contains information licenced under the <a href="https://data-hrm.hub.arcgis.com/pages/open-data-licence">Open Government Licence—Halifax</a>. Road data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL. Population: Statistics Canada, 2021 Census.</p>
+  </footer>
+
+  <script src="vendor/leaflet.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

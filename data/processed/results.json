@@ -1,0 +1,3775 @@
+{
+ "population": 438898,
+ "urban_population": 383002,
+ "rural_population": 55896,
+ "day": {
+  "within": [
+   74.7,
+   97.0,
+   99.6
+  ],
+  "within_urban": [
+   81.2,
+   99.2,
+   100.0
+  ],
+  "within_rural": [
+   30.1,
+   82.2,
+   96.7
+  ],
+  "people_within": [
+   327644,
+   425718,
+   437027
+  ],
+  "crew_first": 93.6,
+  "crew_first_people": 410595,
+  "meets_area_target": 82.3,
+  "meets_urban": 81.2,
+  "meets_rural": 90.4,
+  "median": 6.2,
+  "p90": 10.4,
+  "median_rural": 9.8,
+  "seniors_over_13": 2736
+ },
+ "night": {
+  "within": [
+   71.4,
+   93.8,
+   98.9
+  ],
+  "within_urban": [
+   79.5,
+   97.9,
+   99.9
+  ],
+  "within_rural": [
+   15.3,
+   65.8,
+   92.1
+  ],
+  "people_within": [
+   313215,
+   411868,
+   433963
+  ],
+  "crew_first": 86.7,
+  "crew_first_people": 380616,
+  "meets_area_target": 80.8,
+  "meets_urban": 79.5,
+  "meets_rural": 89.1,
+  "median": 6.2,
+  "p90": 11.5,
+  "median_rural": 11.6,
+  "seniors_over_13": 5276
+ },
+ "clock": {
+  "sooner": 0,
+  "sooner_avg": 0,
+  "sooner_where": [],
+  "later": 36788,
+  "later_avg": 4.1,
+  "later_where": [
+   [
+    "Upper Tantallon",
+    3693
+   ],
+   [
+    "Porters Lake",
+    3602
+   ],
+   [
+    "Stillwater Lake",
+    2347
+   ],
+   [
+    "Hubley",
+    2324
+   ],
+   [
+    "Herring Cove",
+    2027
+   ],
+   [
+    "Williamswood",
+    1507
+   ]
+  ],
+  "resident_minutes": 151590,
+  "lose_crew_first": 29979
+ },
+ "travel_only": {
+  "urban_within_5": 84.1,
+  "rural_within_10": 91.0,
+  "all_within": [
+   69.0,
+   79.7,
+   95.7,
+   98.4,
+   99.3
+  ],
+  "urban_p90": 346,
+  "rural_p90": 584
+ },
+ "scenarios": {
+  "before": {
+   "within": [
+    71.4,
+    94.3,
+    98.9
+   ],
+   "within_urban": [
+    79.5,
+    98.1,
+    99.8
+   ],
+   "within_rural": [
+    16.1,
+    68.1,
+    93.3
+   ],
+   "people_within": [
+    313324,
+    413725,
+    434199
+   ],
+   "crew_first": 87.2,
+   "crew_first_people": 382565,
+   "meets_area_target": 80.9,
+   "meets_urban": 79.5,
+   "meets_rural": 90.6,
+   "median": 6.2,
+   "p90": 11.3,
+   "median_rural": 11.3,
+   "seniors_over_13": 4717,
+   "vs_today": {
+    "sooner": 12780,
+    "sooner_avg": -3.7,
+    "sooner_where": [
+     [
+      "Upper Tantallon",
+      3693
+     ],
+     [
+      "Stillwater Lake",
+      2347
+     ],
+     [
+      "Hubley",
+      2324
+     ],
+     [
+      "Head of St Margarets Bay",
+      1317
+     ],
+     [
+      "Tantallon",
+      838
+     ],
+     [
+      "Hammonds Plains",
+      706
+     ]
+    ],
+    "later": 10206,
+    "later_avg": 3.6,
+    "later_where": [
+     [
+      "Hammonds Plains",
+      8503
+     ],
+     [
+      "Lucasville",
+      865
+     ],
+     [
+      "Upper Hammonds Plains",
+      773
+     ],
+     [
+      "Bedford",
+      64
+     ]
+    ],
+    "resident_minutes": -9726
+   }
+  },
+  "dec14": {
+   "sooner": 10206,
+   "sooner_avg": -3.6,
+   "sooner_where": [
+    [
+     "Hammonds Plains",
+     8503
+    ],
+    [
+     "Lucasville",
+     865
+    ],
+    [
+     "Upper Hammonds Plains",
+     773
+    ],
+    [
+     "Bedford",
+     64
+    ]
+   ],
+   "later": 12780,
+   "later_avg": 3.7,
+   "later_where": [
+    [
+     "Upper Tantallon",
+     3693
+    ],
+    [
+     "Stillwater Lake",
+     2347
+    ],
+    [
+     "Hubley",
+     2324
+    ],
+    [
+     "Head of St Margarets Bay",
+     1317
+    ],
+    [
+     "Tantallon",
+     838
+    ],
+    [
+     "Hammonds Plains",
+     706
+    ]
+   ],
+   "resident_minutes": 9726
+  },
+  "plan": {
+   "within": [
+    72.8,
+    93.9,
+    98.9
+   ],
+   "within_urban": [
+    81.2,
+    98.0,
+    99.9
+   ],
+   "within_rural": [
+    15.8,
+    65.8,
+    92.1
+   ],
+   "people_within": [
+    319705,
+    411970,
+    433963
+   ],
+   "crew_first": 86.7,
+   "crew_first_people": 380616,
+   "meets_area_target": 82.2,
+   "meets_urban": 81.2,
+   "meets_rural": 89.1,
+   "median": 6.2,
+   "p90": 11.5,
+   "median_rural": 11.6,
+   "seniors_over_13": 5269,
+   "vs_today": {
+    "sooner": 9800,
+    "sooner_avg": -2.9,
+    "sooner_where": [
+     [
+      "Bedford",
+      8080
+     ],
+     [
+      "Hammonds Plains",
+      1721
+     ]
+    ],
+    "later": 0,
+    "later_avg": 0,
+    "later_where": [],
+    "resident_minutes": -29840
+   },
+   "vs_before": {
+    "sooner": 18254,
+    "sooner_avg": -3.6,
+    "sooner_where": [
+     [
+      "Hammonds Plains",
+      8536
+     ],
+     [
+      "Bedford",
+      8080
+     ],
+     [
+      "Lucasville",
+      865
+     ],
+     [
+      "Upper Hammonds Plains",
+      773
+     ]
+    ],
+    "later": 12780,
+    "later_avg": 3.7,
+    "later_where": [
+     [
+      "Upper Tantallon",
+      3693
+     ],
+     [
+      "Stillwater Lake",
+      2347
+     ],
+     [
+      "Hubley",
+      2324
+     ],
+     [
+      "Head of St Margarets Bay",
+      1317
+     ],
+     [
+      "Tantallon",
+      838
+     ],
+     [
+      "Hammonds Plains",
+      706
+     ]
+    ],
+    "resident_minutes": -20114
+   }
+  },
+  "keep_both": {
+   "within": [
+    73.6,
+    95.1,
+    99.0
+   ],
+   "within_urban": [
+    81.7,
+    98.8,
+    99.9
+   ],
+   "within_rural": [
+    18.3,
+    70.1,
+    93.3
+   ],
+   "people_within": [
+    323244,
+    417493,
+    434706
+   ],
+   "crew_first": 88.3,
+   "crew_first_people": 387699,
+   "meets_area_target": 82.9,
+   "meets_urban": 81.7,
+   "meets_rural": 90.6,
+   "median": 6.2,
+   "p90": 11.0,
+   "median_rural": 11.1,
+   "seniors_over_13": 4409,
+   "vs_today": {
+    "sooner": 22580,
+    "sooner_avg": -3.4,
+    "sooner_where": [
+     [
+      "Bedford",
+      8080
+     ],
+     [
+      "Upper Tantallon",
+      3693
+     ],
+     [
+      "Hammonds Plains",
+      2426
+     ],
+     [
+      "Stillwater Lake",
+      2347
+     ],
+     [
+      "Hubley",
+      2324
+     ],
+     [
+      "Head of St Margarets Bay",
+      1317
+     ]
+    ],
+    "later": 0,
+    "later_avg": 0,
+    "later_where": [],
+    "resident_minutes": -77417
+   },
+   "vs_plan": {
+    "sooner": 12780,
+    "sooner_avg": -3.7,
+    "sooner_where": [
+     [
+      "Upper Tantallon",
+      3693
+     ],
+     [
+      "Stillwater Lake",
+      2347
+     ],
+     [
+      "Hubley",
+      2324
+     ],
+     [
+      "Head of St Margarets Bay",
+      1317
+     ],
+     [
+      "Tantallon",
+      838
+     ],
+     [
+      "Hammonds Plains",
+      706
+     ]
+    ],
+    "later": 0,
+    "later_avg": 0,
+    "later_where": [],
+    "resident_minutes": -47577
+   }
+  },
+  "before_daytime": {
+   "sooner": 0,
+   "sooner_avg": 0,
+   "sooner_where": [],
+   "later": 0,
+   "later_avg": 0,
+   "later_where": [],
+   "resident_minutes": 0
+  },
+  "plan_daytime": {
+   "sooner": 9800,
+   "sooner_avg": -2.9,
+   "sooner_where": [
+    [
+     "Bedford",
+     8080
+    ],
+    [
+     "Hammonds Plains",
+     1721
+    ]
+   ],
+   "later": 0,
+   "later_avg": 0,
+   "later_where": [],
+   "resident_minutes": -29840
+  }
+ },
+ "next_station": [
+  {
+   "id": 65,
+   "name": "Upper Tantallon",
+   "staffing": "weekday",
+   "sooner": 12780,
+   "avg": 3.7,
+   "minutes": 47577,
+   "new13": 5523,
+   "new8": 3538
+  },
+  {
+   "id": 23,
+   "name": "Chezzetcook",
+   "staffing": "weekday",
+   "sooner": 7477,
+   "avg": 4.3,
+   "minutes": 32519,
+   "new13": 3529,
+   "new8": 2595
+  },
+  {
+   "id": 21,
+   "name": "Lake Echo",
+   "staffing": "volunteer",
+   "sooner": 6459,
+   "avg": 3.8,
+   "minutes": 24586,
+   "new13": 1426,
+   "new8": 3052
+  },
+  {
+   "id": 54,
+   "name": "Shad Bay",
+   "staffing": "weekday",
+   "sooner": 4922,
+   "avg": 4.5,
+   "minutes": 22048,
+   "new13": 1171,
+   "new8": 2359
+  },
+  {
+   "id": 48,
+   "name": "Beaver Bank - Kinsac",
+   "staffing": "volunteer",
+   "sooner": 5151,
+   "avg": 4.0,
+   "minutes": 20963,
+   "new13": 166,
+   "new8": 4223
+  },
+  {
+   "id": 52,
+   "name": "Prospect",
+   "staffing": "volunteer",
+   "sooner": 3738,
+   "avg": 4.3,
+   "minutes": 16645,
+   "new13": 641,
+   "new8": 2506
+  },
+  {
+   "id": 20,
+   "name": "Lawrencetown",
+   "staffing": "volunteer",
+   "sooner": 3924,
+   "avg": 4.1,
+   "minutes": 15972,
+   "new13": 676,
+   "new8": 2290
+  },
+  {
+   "id": 62,
+   "name": "Williamswood",
+   "staffing": "weekday",
+   "sooner": 3750,
+   "avg": 3.9,
+   "minutes": 14744,
+   "new13": 1109,
+   "new8": 1349
+  },
+  {
+   "id": 60,
+   "name": "Herring Cove",
+   "staffing": "weekday",
+   "sooner": 3609,
+   "avg": 4.0,
+   "minutes": 14628,
+   "new13": 664,
+   "new8": 2480
+  },
+  {
+   "id": 55,
+   "name": "Seabright",
+   "staffing": "volunteer",
+   "sooner": 3442,
+   "avg": 4.2,
+   "minutes": 14365,
+   "new13": 1698,
+   "new8": 1094
+  },
+  {
+   "id": 19,
+   "name": "Lawrencetown Beach",
+   "staffing": "volunteer",
+   "sooner": 3381,
+   "avg": 3.9,
+   "minutes": 13282,
+   "new13": 1580,
+   "new8": 1104
+  },
+  {
+   "id": 24,
+   "name": "Musquodoboit Harbour",
+   "staffing": "weekday",
+   "sooner": 3067,
+   "avg": 4.2,
+   "minutes": 12855,
+   "new13": 1083,
+   "new8": 1265
+  },
+  {
+   "id": 56,
+   "name": "Black Point",
+   "staffing": "weekday",
+   "sooner": 2705,
+   "avg": 4.1,
+   "minutes": 11141,
+   "new13": 1267,
+   "new8": 842
+  },
+  {
+   "id": 26,
+   "name": "Oyster Pond",
+   "staffing": "volunteer",
+   "sooner": 2322,
+   "avg": 4.3,
+   "minutes": 10062,
+   "new13": 862,
+   "new8": 610
+  },
+  {
+   "id": 41,
+   "name": "Waverley",
+   "staffing": "volunteer",
+   "sooner": 2722,
+   "avg": 3.6,
+   "minutes": 9937,
+   "new13": 115,
+   "new8": 1715
+  },
+  {
+   "id": 42,
+   "name": "Wellington - Fletchers Lake",
+   "staffing": "volunteer",
+   "sooner": 2605,
+   "avg": 3.5,
+   "minutes": 9204,
+   "new13": 210,
+   "new8": 1750
+  },
+  {
+   "id": 43,
+   "name": "Grand Lake - Oakfield",
+   "staffing": "volunteer",
+   "sooner": 2267,
+   "avg": 3.6,
+   "minutes": 8282,
+   "new13": 202,
+   "new8": 1286
+  },
+  {
+   "id": 40,
+   "name": "Dutch Settlement",
+   "staffing": "volunteer",
+   "sooner": 1530,
+   "avg": 4.4,
+   "minutes": 6704,
+   "new13": 594,
+   "new8": 771
+  },
+  {
+   "id": 22,
+   "name": "North Preston",
+   "staffing": "volunteer",
+   "sooner": 886,
+   "avg": 4.1,
+   "minutes": 3697,
+   "new13": 7,
+   "new8": 607
+  },
+  {
+   "id": 39,
+   "name": "Upper Musquodoboit",
+   "staffing": "volunteer",
+   "sooner": 762,
+   "avg": 4.4,
+   "minutes": 3345,
+   "new13": 204,
+   "new8": 217
+  },
+  {
+   "id": 25,
+   "name": "Ostrea Lake - Pleasant Point",
+   "staffing": "volunteer",
+   "sooner": 789,
+   "avg": 4.0,
+   "minutes": 3218,
+   "new13": 403,
+   "new8": 243
+  },
+  {
+   "id": 36,
+   "name": "Meaghers Grant",
+   "staffing": "volunteer",
+   "sooner": 700,
+   "avg": 4.1,
+   "minutes": 2872,
+   "new13": 207,
+   "new8": 255
+  },
+  {
+   "id": 35,
+   "name": "Cooks Brook",
+   "staffing": "volunteer",
+   "sooner": 689,
+   "avg": 4.0,
+   "minutes": 2814,
+   "new13": 372,
+   "new8": 97
+  },
+  {
+   "id": 31,
+   "name": "East Ship Harbour",
+   "staffing": "volunteer",
+   "sooner": 621,
+   "avg": 4.3,
+   "minutes": 2671,
+   "new13": 45,
+   "new8": 244
+  },
+  {
+   "id": 30,
+   "name": "Tangier",
+   "staffing": "volunteer",
+   "sooner": 590,
+   "avg": 4.2,
+   "minutes": 2460,
+   "new13": 184,
+   "new8": 231
+  },
+  {
+   "id": 29,
+   "name": "Moser River",
+   "staffing": "volunteer",
+   "sooner": 401,
+   "avg": 4.4,
+   "minutes": 1782,
+   "new13": 151,
+   "new8": 195
+  },
+  {
+   "id": 47,
+   "name": "Goffs",
+   "staffing": "volunteer",
+   "sooner": 421,
+   "avg": 4.0,
+   "minutes": 1710,
+   "new13": 61,
+   "new8": 202
+  },
+  {
+   "id": 33,
+   "name": "Three Harbours",
+   "staffing": "volunteer",
+   "sooner": 361,
+   "avg": 4.0,
+   "minutes": 1436,
+   "new13": 80,
+   "new8": 190
+  },
+  {
+   "id": 34,
+   "name": "Mushaboom",
+   "staffing": "volunteer",
+   "sooner": 263,
+   "avg": 4.2,
+   "minutes": 1109,
+   "new13": 90,
+   "new8": 122
+  }
+ ],
+ "closures": [
+  {
+   "id": 8,
+   "name": "Bedford",
+   "later": 28048,
+   "avg": 4.0,
+   "minutes": 115714
+  },
+  {
+   "id": 6,
+   "name": "Spryfield",
+   "later": 24783,
+   "avg": 4.2,
+   "minutes": 104912
+  },
+  {
+   "id": 7,
+   "name": "Knightsridge Dr",
+   "later": 26921,
+   "avg": 3.5,
+   "minutes": 96295
+  },
+  {
+   "id": 16,
+   "name": "Eastern Passage",
+   "later": 10910,
+   "avg": 8.1,
+   "minutes": 88780
+  },
+  {
+   "id": 50,
+   "name": "Hammonds Plains",
+   "later": 14490,
+   "avg": 5.3,
+   "minutes": 77740
+  },
+  {
+   "id": 9,
+   "name": "Metropolitan",
+   "later": 23135,
+   "avg": 3.2,
+   "minutes": 74528
+  },
+  {
+   "id": 17,
+   "name": "Cole Harbour",
+   "later": 25141,
+   "avg": 2.6,
+   "minutes": 66578
+  },
+  {
+   "id": 58,
+   "name": "Lakeside",
+   "later": 11514,
+   "avg": 5.3,
+   "minutes": 61131
+  },
+  {
+   "id": 45,
+   "name": "Fall River",
+   "later": 8588,
+   "avg": 6.4,
+   "minutes": 55617
+  },
+  {
+   "id": 2,
+   "name": "University Ave",
+   "later": 23070,
+   "avg": 2.0,
+   "minutes": 48594
+  },
+  {
+   "id": 5,
+   "name": "Bayers Rd",
+   "later": 17200,
+   "avg": 2.1,
+   "minutes": 42650
+  },
+  {
+   "id": 14,
+   "name": "Walker/Second",
+   "later": 13289,
+   "avg": 2.4,
+   "minutes": 33212
+  },
+  {
+   "id": 18,
+   "name": "Westphal",
+   "later": 10513,
+   "avg": 2.7,
+   "minutes": 30241
+  },
+  {
+   "id": 23,
+   "name": "Chezzetcook",
+   "later": 6432,
+   "avg": 4.5,
+   "minutes": 29272
+  },
+  {
+   "id": 3,
+   "name": "West St",
+   "later": 14583,
+   "avg": 1.6,
+   "minutes": 27891
+  },
+  {
+   "id": 12,
+   "name": "Highfield Park",
+   "later": 11113,
+   "avg": 2.3,
+   "minutes": 26831
+  },
+  {
+   "id": 54,
+   "name": "Shad Bay",
+   "later": 4638,
+   "avg": 5.7,
+   "minutes": 26272
+  },
+  {
+   "id": 10,
+   "name": "Millwood",
+   "later": 9952,
+   "avg": 2.5,
+   "minutes": 25685
+  },
+  {
+   "id": 15,
+   "name": "Pleasant St",
+   "later": 7686,
+   "avg": 2.8,
+   "minutes": 23262
+  },
+  {
+   "id": 13,
+   "name": "King St",
+   "later": 8554,
+   "avg": 2.4,
+   "minutes": 23249
+  },
+  {
+   "id": 55,
+   "name": "Seabright",
+   "later": 2632,
+   "avg": 8.3,
+   "minutes": 21961
+  },
+  {
+   "id": 4,
+   "name": "Lady Hammond",
+   "later": 8566,
+   "avg": 2.3,
+   "minutes": 21085
+  },
+  {
+   "id": 62,
+   "name": "Williamswood",
+   "later": 2589,
+   "avg": 7.8,
+   "minutes": 20240
+  },
+  {
+   "id": 56,
+   "name": "Black Point",
+   "later": 2363,
+   "avg": 8.5,
+   "minutes": 20157
+  },
+  {
+   "id": 28,
+   "name": "Sheet Harbour",
+   "later": 1336,
+   "avg": 14.1,
+   "minutes": 18842
+  },
+  {
+   "id": 52,
+   "name": "Prospect",
+   "later": 3173,
+   "avg": 5.9,
+   "minutes": 18707
+  },
+  {
+   "id": 24,
+   "name": "Musquodoboit Harbour",
+   "later": 2162,
+   "avg": 7.4,
+   "minutes": 16106
+  },
+  {
+   "id": 21,
+   "name": "Lake Echo",
+   "later": 3049,
+   "avg": 5.1,
+   "minutes": 15805
+  },
+  {
+   "id": 26,
+   "name": "Oyster Pond",
+   "later": 1603,
+   "avg": 8.6,
+   "minutes": 13882
+  },
+  {
+   "id": 38,
+   "name": "Middle Musquodoboit",
+   "later": 1190,
+   "avg": 11.6,
+   "minutes": 13795
+  },
+  {
+   "id": 19,
+   "name": "Lawrencetown Beach",
+   "later": 2218,
+   "avg": 5.8,
+   "minutes": 12932
+  },
+  {
+   "id": 48,
+   "name": "Beaver Bank - Kinsac",
+   "later": 3214,
+   "avg": 3.9,
+   "minutes": 12736
+  },
+  {
+   "id": 11,
+   "name": "Patton Rd",
+   "later": 3765,
+   "avg": 3.3,
+   "minutes": 12563
+  },
+  {
+   "id": 40,
+   "name": "Dutch Settlement",
+   "later": 1174,
+   "avg": 9.5,
+   "minutes": 11268
+  },
+  {
+   "id": 60,
+   "name": "Herring Cove",
+   "later": 2433,
+   "avg": 4.3,
+   "minutes": 10570
+  },
+  {
+   "id": 65,
+   "name": "Upper Tantallon",
+   "later": 3625,
+   "avg": 2.5,
+   "minutes": 10267
+  },
+  {
+   "id": 39,
+   "name": "Upper Musquodoboit",
+   "later": 695,
+   "avg": 11.1,
+   "minutes": 7726
+  },
+  {
+   "id": 20,
+   "name": "Lawrencetown",
+   "later": 2619,
+   "avg": 2.7,
+   "minutes": 7178
+  },
+  {
+   "id": 43,
+   "name": "Grand Lake - Oakfield",
+   "later": 1207,
+   "avg": 4.8,
+   "minutes": 5821
+  },
+  {
+   "id": 25,
+   "name": "Ostrea Lake - Pleasant Point",
+   "later": 529,
+   "avg": 8.2,
+   "minutes": 4365
+  },
+  {
+   "id": 29,
+   "name": "Moser River",
+   "later": 377,
+   "avg": 10.2,
+   "minutes": 3859
+  },
+  {
+   "id": 36,
+   "name": "Meaghers Grant",
+   "later": 492,
+   "avg": 6.8,
+   "minutes": 3371
+  },
+  {
+   "id": 30,
+   "name": "Tangier",
+   "later": 445,
+   "avg": 6.3,
+   "minutes": 2809
+  },
+  {
+   "id": 22,
+   "name": "North Preston",
+   "later": 762,
+   "avg": 3.1,
+   "minutes": 2345
+  },
+  {
+   "id": 47,
+   "name": "Goffs",
+   "later": 300,
+   "avg": 7.5,
+   "minutes": 2259
+  },
+  {
+   "id": 31,
+   "name": "East Ship Harbour",
+   "later": 295,
+   "avg": 5.6,
+   "minutes": 1837
+  },
+  {
+   "id": 41,
+   "name": "Waverley",
+   "later": 0,
+   "avg": 0,
+   "minutes": 1607
+  },
+  {
+   "id": 33,
+   "name": "Three Harbours",
+   "later": 276,
+   "avg": 5.8,
+   "minutes": 1604
+  },
+  {
+   "id": 35,
+   "name": "Cooks Brook",
+   "later": 281,
+   "avg": 5.1,
+   "minutes": 1436
+  },
+  {
+   "id": 34,
+   "name": "Mushaboom",
+   "later": 176,
+   "avg": 6.9,
+   "minutes": 1223
+  },
+  {
+   "id": 42,
+   "name": "Wellington - Fletchers Lake",
+   "later": 0,
+   "avg": 0,
+   "minutes": 422
+  }
+ ],
+ "communities": [
+  {
+   "name": "Antrim",
+   "pop": 113,
+   "s65": 17.1,
+   "day": 24.9,
+   "night": 24.9,
+   "plan": 24.9,
+   "over13": 113,
+   "over17": 112,
+   "urban": 0,
+   "first": 36,
+   "at": [
+    -63.3534,
+    44.9663
+   ]
+  },
+  {
+   "name": "Bald Rock",
+   "pop": 79,
+   "s65": 16.1,
+   "day": 13.2,
+   "night": 17.7,
+   "plan": 17.7,
+   "over13": 79,
+   "over17": 34,
+   "urban": 0,
+   "first": 62,
+   "at": [
+    -63.5772,
+    44.4714
+   ]
+  },
+  {
+   "name": "Bayside",
+   "pop": 228,
+   "s65": 23.8,
+   "day": 6.6,
+   "night": 11.1,
+   "plan": 11.1,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 54,
+   "at": [
+    -63.8029,
+    44.5314
+   ]
+  },
+  {
+   "name": "Bear Cove",
+   "pop": 62,
+   "s65": 22.2,
+   "day": 7.2,
+   "night": 11.7,
+   "plan": 11.7,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 60,
+   "at": [
+    -63.5445,
+    44.5365
+   ]
+  },
+  {
+   "name": "Beaver Bank",
+   "pop": 7249,
+   "s65": 14.7,
+   "day": 10.0,
+   "night": 10.0,
+   "plan": 10.0,
+   "over13": 166,
+   "over17": 0,
+   "urban": 1,
+   "first": 9,
+   "at": [
+    -63.6834,
+    44.8272
+   ]
+  },
+  {
+   "name": "Beaver Harbour",
+   "pop": 54,
+   "s65": 38.4,
+   "day": 12.3,
+   "night": 12.3,
+   "plan": 12.3,
+   "over13": 16,
+   "over17": 0,
+   "urban": 0,
+   "first": 28,
+   "at": [
+    -62.42,
+    44.8903
+   ]
+  },
+  {
+   "name": "Bedford",
+   "pop": 27888,
+   "s65": 18.6,
+   "day": 7.2,
+   "night": 7.2,
+   "plan": 6.3,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 8,
+   "at": [
+    -63.6818,
+    44.7178
+   ]
+  },
+  {
+   "name": "Beechville",
+   "pop": 2057,
+   "s65": 6.3,
+   "day": 7.3,
+   "night": 7.3,
+   "plan": 7.3,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 58,
+   "at": [
+    -63.6816,
+    44.6353
+   ]
+  },
+  {
+   "name": "Big Lake",
+   "pop": 55,
+   "s65": 23.8,
+   "day": 12.3,
+   "night": 16.8,
+   "plan": 16.8,
+   "over13": 55,
+   "over17": 6,
+   "urban": 0,
+   "first": 54,
+   "at": [
+    -63.8633,
+    44.5253
+   ]
+  },
+  {
+   "name": "Black Point",
+   "pop": 241,
+   "s65": 26.6,
+   "day": 4.1,
+   "night": 8.6,
+   "plan": 8.6,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 56,
+   "at": [
+    -63.9824,
+    44.653
+   ]
+  },
+  {
+   "name": "Blind Bay",
+   "pop": 139,
+   "s65": 25.0,
+   "day": 12.4,
+   "night": 16.9,
+   "plan": 16.9,
+   "over13": 134,
+   "over17": 73,
+   "urban": 0,
+   "first": 54,
+   "at": [
+    -63.8238,
+    44.5142
+   ]
+  },
+  {
+   "name": "Boutiliers Point",
+   "pop": 866,
+   "s65": 25.0,
+   "day": 10.0,
+   "night": 14.5,
+   "plan": 14.5,
+   "over13": 715,
+   "over17": 93,
+   "urban": 1,
+   "first": 56,
+   "at": [
+    -63.9467,
+    44.6644
+   ]
+  },
+  {
+   "name": "Brookside",
+   "pop": 1847,
+   "s65": 16.5,
+   "day": 12.2,
+   "night": 12.2,
+   "plan": 12.2,
+   "over13": 625,
+   "over17": 0,
+   "urban": 1,
+   "first": 52,
+   "at": [
+    -63.716,
+    44.5463
+   ]
+  },
+  {
+   "name": "Brookvale",
+   "pop": 78,
+   "s65": 34.4,
+   "day": 10.6,
+   "night": 10.6,
+   "plan": 10.6,
+   "over13": 12,
+   "over17": 0,
+   "urban": 0,
+   "first": 38,
+   "at": [
+    -63.108,
+    45.0285
+   ]
+  },
+  {
+   "name": "Carrolls Corner",
+   "pop": 386,
+   "s65": 16.4,
+   "day": 16.2,
+   "night": 16.2,
+   "plan": 16.2,
+   "over13": 344,
+   "over17": 85,
+   "urban": 0,
+   "first": 40,
+   "at": [
+    -63.3834,
+    45.0103
+   ]
+  },
+  {
+   "name": "Chaswood",
+   "pop": 63,
+   "s65": 20.2,
+   "day": 10.0,
+   "night": 10.0,
+   "plan": 10.0,
+   "over13": 14,
+   "over17": 0,
+   "urban": 0,
+   "first": 38,
+   "at": [
+    -63.2051,
+    45.0477
+   ]
+  },
+  {
+   "name": "Cherry Brook",
+   "pop": 126,
+   "s65": 25.5,
+   "day": 7.0,
+   "night": 7.0,
+   "plan": 7.0,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 18,
+   "at": [
+    -63.4761,
+    44.7083
+   ]
+  },
+  {
+   "name": "Clam Bay",
+   "pop": 134,
+   "s65": 30.8,
+   "day": 18.0,
+   "night": 18.0,
+   "plan": 18.0,
+   "over13": 134,
+   "over17": 97,
+   "urban": 0,
+   "first": 26,
+   "at": [
+    -62.9284,
+    44.7332
+   ]
+  },
+  {
+   "name": "Clam Harbour",
+   "pop": 76,
+   "s65": 31.3,
+   "day": 22.6,
+   "night": 22.6,
+   "plan": 22.6,
+   "over13": 76,
+   "over17": 76,
+   "urban": 0,
+   "first": 26,
+   "at": [
+    -62.8794,
+    44.7342
+   ]
+  },
+  {
+   "name": "Cole Harbour",
+   "pop": 19626,
+   "s65": 18.5,
+   "day": 6.1,
+   "night": 6.1,
+   "plan": 6.1,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 17,
+   "at": [
+    -63.4857,
+    44.667
+   ]
+  },
+  {
+   "name": "Conrod Settlement",
+   "pop": 277,
+   "s65": 20.2,
+   "day": 7.9,
+   "night": 12.4,
+   "plan": 12.4,
+   "over13": 95,
+   "over17": 0,
+   "urban": 0,
+   "first": 23,
+   "at": [
+    -63.2399,
+    44.7645
+   ]
+  },
+  {
+   "name": "Cooks Brook",
+   "pop": 121,
+   "s65": 16.0,
+   "day": 11.8,
+   "night": 11.8,
+   "plan": 11.8,
+   "over13": 23,
+   "over17": 0,
+   "urban": 0,
+   "first": 35,
+   "at": [
+    -63.2755,
+    45.0103
+   ]
+  },
+  {
+   "name": "Cow Bay",
+   "pop": 1212,
+   "s65": 16.1,
+   "day": 8.6,
+   "night": 8.6,
+   "plan": 8.6,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 16,
+   "at": [
+    -63.4318,
+    44.6287
+   ]
+  },
+  {
+   "name": "Dartmouth",
+   "pop": 72650,
+   "s65": 20.1,
+   "day": 6.3,
+   "night": 6.3,
+   "plan": 6.3,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 14,
+   "at": [
+    -63.549,
+    44.678
+   ]
+  },
+  {
+   "name": "Dean",
+   "pop": 145,
+   "s65": 30.4,
+   "day": 15.7,
+   "night": 15.7,
+   "plan": 15.7,
+   "over13": 128,
+   "over17": 31,
+   "urban": 0,
+   "first": 39,
+   "at": [
+    -62.8841,
+    45.1878
+   ]
+  },
+  {
+   "name": "Devon",
+   "pop": 109,
+   "s65": 15.1,
+   "day": 12.7,
+   "night": 12.7,
+   "plan": 12.7,
+   "over13": 27,
+   "over17": 2,
+   "urban": 0,
+   "first": 47,
+   "at": [
+    -63.4242,
+    44.9063
+   ]
+  },
+  {
+   "name": "Duncans Cove",
+   "pop": 96,
+   "s65": 17.8,
+   "day": 12.6,
+   "night": 17.1,
+   "plan": 17.1,
+   "over13": 96,
+   "over17": 54,
+   "urban": 0,
+   "first": 60,
+   "at": [
+    -63.533,
+    44.4989
+   ]
+  },
+  {
+   "name": "Dutch Settlement",
+   "pop": 574,
+   "s65": 15.5,
+   "day": 10.0,
+   "night": 10.0,
+   "plan": 10.0,
+   "over13": 4,
+   "over17": 0,
+   "urban": 0,
+   "first": 40,
+   "at": [
+    -63.4434,
+    44.9869
+   ]
+  },
+  {
+   "name": "East Chezzetcook",
+   "pop": 550,
+   "s65": 20.0,
+   "day": 9.0,
+   "night": 13.5,
+   "plan": 13.5,
+   "over13": 348,
+   "over17": 4,
+   "urban": 0,
+   "first": 23,
+   "at": [
+    -63.2343,
+    44.7267
+   ]
+  },
+  {
+   "name": "East Dover",
+   "pop": 171,
+   "s65": 25.2,
+   "day": 16.6,
+   "night": 21.1,
+   "plan": 21.1,
+   "over13": 171,
+   "over17": 170,
+   "urban": 0,
+   "first": 54,
+   "at": [
+    -63.8527,
+    44.4989
+   ]
+  },
+  {
+   "name": "East Jeddore",
+   "pop": 204,
+   "s65": 28.2,
+   "day": 15.4,
+   "night": 15.4,
+   "plan": 15.4,
+   "over13": 191,
+   "over17": 16,
+   "urban": 0,
+   "first": 26,
+   "at": [
+    -63.0013,
+    44.7267
+   ]
+  },
+  {
+   "name": "East Lawrencetown",
+   "pop": 792,
+   "s65": 15.5,
+   "day": 10.3,
+   "night": 10.3,
+   "plan": 10.3,
+   "over13": 58,
+   "over17": 0,
+   "urban": 0,
+   "first": 19,
+   "at": [
+    -63.3252,
+    44.6606
+   ]
+  },
+  {
+   "name": "East Pennant",
+   "pop": 99,
+   "s65": 21.5,
+   "day": 10.5,
+   "night": 15.0,
+   "plan": 15.0,
+   "over13": 99,
+   "over17": 0,
+   "urban": 0,
+   "first": 62,
+   "at": [
+    -63.6302,
+    44.4681
+   ]
+  },
+  {
+   "name": "East Petpeswick",
+   "pop": 495,
+   "s65": 32.0,
+   "day": 10.9,
+   "night": 15.4,
+   "plan": 15.4,
+   "over13": 335,
+   "over17": 167,
+   "urban": 0,
+   "first": 24,
+   "at": [
+    -63.1526,
+    44.7328
+   ]
+  },
+  {
+   "name": "East Preston",
+   "pop": 971,
+   "s65": 24.6,
+   "day": 11.2,
+   "night": 11.2,
+   "plan": 11.2,
+   "over13": 78,
+   "over17": 0,
+   "urban": 0,
+   "first": 18,
+   "at": [
+    -63.422,
+    44.7218
+   ]
+  },
+  {
+   "name": "East Ship Harbour",
+   "pop": 121,
+   "s65": 31.2,
+   "day": 9.4,
+   "night": 9.4,
+   "plan": 9.4,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 31,
+   "at": [
+    -62.7926,
+    44.7808
+   ]
+  },
+  {
+   "name": "Eastern Passage",
+   "pop": 10145,
+   "s65": 14.2,
+   "day": 5.2,
+   "night": 5.2,
+   "plan": 5.2,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 16,
+   "at": [
+    -63.4751,
+    44.6124
+   ]
+  },
+  {
+   "name": "Ecum Secum West",
+   "pop": 66,
+   "s65": 32.0,
+   "day": 16.4,
+   "night": 16.4,
+   "plan": 16.4,
+   "over13": 66,
+   "over17": 2,
+   "urban": 0,
+   "first": 29,
+   "at": [
+    -62.1664,
+    44.9654
+   ]
+  },
+  {
+   "name": "Elderbank",
+   "pop": 225,
+   "s65": 24.9,
+   "day": 14.3,
+   "night": 14.3,
+   "plan": 14.3,
+   "over13": 139,
+   "over17": 23,
+   "urban": 0,
+   "first": 38,
+   "at": [
+    -63.2164,
+    44.9814
+   ]
+  },
+  {
+   "name": "Elmsdale",
+   "pop": 417,
+   "s65": 14.2,
+   "day": 14.8,
+   "night": 14.8,
+   "plan": 14.8,
+   "over13": 334,
+   "over17": 0,
+   "urban": 0,
+   "first": 40,
+   "at": [
+    -63.4959,
+    44.9543
+   ]
+  },
+  {
+   "name": "Elmsvale",
+   "pop": 176,
+   "s65": 28.3,
+   "day": 10.5,
+   "night": 10.5,
+   "plan": 10.5,
+   "over13": 13,
+   "over17": 3,
+   "urban": 0,
+   "first": 38,
+   "at": [
+    -63.0776,
+    45.0842
+   ]
+  },
+  {
+   "name": "Enfield",
+   "pop": 72,
+   "s65": 14.9,
+   "day": 11.1,
+   "night": 11.1,
+   "plan": 11.1,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 43,
+   "at": [
+    -63.5553,
+    44.9144
+   ]
+  },
+  {
+   "name": "Fall River",
+   "pop": 6978,
+   "s65": 12.4,
+   "day": 7.6,
+   "night": 7.6,
+   "plan": 7.6,
+   "over13": 181,
+   "over17": 0,
+   "urban": 1,
+   "first": 45,
+   "at": [
+    -63.6203,
+    44.8173
+   ]
+  },
+  {
+   "name": "Fergusons Cove",
+   "pop": 243,
+   "s65": 23.0,
+   "day": 10.3,
+   "night": 11.9,
+   "plan": 11.9,
+   "over13": 24,
+   "over17": 0,
+   "urban": 1,
+   "first": 6,
+   "at": [
+    -63.5591,
+    44.5993
+   ]
+  },
+  {
+   "name": "Fletchers Lake",
+   "pop": 778,
+   "s65": 16.6,
+   "day": 7.7,
+   "night": 7.7,
+   "plan": 7.7,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 45,
+   "at": [
+    -63.6046,
+    44.8446
+   ]
+  },
+  {
+   "name": "French Village",
+   "pop": 72,
+   "s65": 28.9,
+   "day": 10.6,
+   "night": 10.6,
+   "plan": 10.6,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 55,
+   "at": [
+    -63.917,
+    44.6308
+   ]
+  },
+  {
+   "name": "Gaetz Brook",
+   "pop": 512,
+   "s65": 18.9,
+   "day": 9.2,
+   "night": 13.7,
+   "plan": 13.7,
+   "over13": 326,
+   "over17": 0,
+   "urban": 0,
+   "first": 23,
+   "at": [
+    -63.2075,
+    44.7699
+   ]
+  },
+  {
+   "name": "Glen Haven",
+   "pop": 747,
+   "s65": 27.2,
+   "day": 13.2,
+   "night": 13.9,
+   "plan": 13.9,
+   "over13": 429,
+   "over17": 4,
+   "urban": 1,
+   "first": 55,
+   "at": [
+    -63.9164,
+    44.6409
+   ]
+  },
+  {
+   "name": "Glen Margaret",
+   "pop": 270,
+   "s65": 23.6,
+   "day": 11.3,
+   "night": 11.3,
+   "plan": 11.3,
+   "over13": 31,
+   "over17": 0,
+   "urban": 0,
+   "first": 55,
+   "at": [
+    -63.9166,
+    44.5853
+   ]
+  },
+  {
+   "name": "Glenmore",
+   "pop": 59,
+   "s65": 24.1,
+   "day": 8.5,
+   "night": 8.5,
+   "plan": 8.5,
+   "over13": 5,
+   "over17": 0,
+   "urban": 0,
+   "first": 38,
+   "at": [
+    -63.1489,
+    45.0714
+   ]
+  },
+  {
+   "name": "Goffs",
+   "pop": 185,
+   "s65": 15.5,
+   "day": 11.0,
+   "night": 11.0,
+   "plan": 11.0,
+   "over13": 62,
+   "over17": 2,
+   "urban": 0,
+   "first": 47,
+   "at": [
+    -63.4994,
+    44.8821
+   ]
+  },
+  {
+   "name": "Goodwood",
+   "pop": 161,
+   "s65": 14.3,
+   "day": 11.7,
+   "night": 11.7,
+   "plan": 11.7,
+   "over13": 3,
+   "over17": 0,
+   "urban": 0,
+   "first": 6,
+   "at": [
+    -63.6865,
+    44.5994
+   ]
+  },
+  {
+   "name": "Grand Desert",
+   "pop": 370,
+   "s65": 17.9,
+   "day": 11.5,
+   "night": 16.0,
+   "plan": 16.0,
+   "over13": 370,
+   "over17": 31,
+   "urban": 0,
+   "first": 23,
+   "at": [
+    -63.2594,
+    44.6892
+   ]
+  },
+  {
+   "name": "Grand Lake",
+   "pop": 525,
+   "s65": 14.2,
+   "day": 10.4,
+   "night": 10.4,
+   "plan": 10.4,
+   "over13": 79,
+   "over17": 0,
+   "urban": 0,
+   "first": 43,
+   "at": [
+    -63.5843,
+    44.884
+   ]
+  },
+  {
+   "name": "Greenwood",
+   "pop": 63,
+   "s65": 29.5,
+   "day": 12.2,
+   "night": 12.2,
+   "plan": 12.2,
+   "over13": 18,
+   "over17": 0,
+   "urban": 0,
+   "first": 39,
+   "at": [
+    -63.0016,
+    45.1161
+   ]
+  },
+  {
+   "name": "Hacketts Cove",
+   "pop": 504,
+   "s65": 25.8,
+   "day": 14.2,
+   "night": 14.2,
+   "plan": 14.2,
+   "over13": 443,
+   "over17": 0,
+   "urban": 0,
+   "first": 55,
+   "at": [
+    -63.93,
+    44.562
+   ]
+  },
+  {
+   "name": "Halibut Bay",
+   "pop": 75,
+   "s65": 22.4,
+   "day": 6.2,
+   "night": 10.7,
+   "plan": 10.7,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 60,
+   "at": [
+    -63.5526,
+    44.547
+   ]
+  },
+  {
+   "name": "Halifax",
+   "pop": 157014,
+   "s65": 16.4,
+   "day": 5.5,
+   "night": 5.5,
+   "plan": 5.5,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 7,
+   "at": [
+    -63.6215,
+    44.6508
+   ]
+  },
+  {
+   "name": "Hammonds Plains",
+   "pop": 10754,
+   "s65": 11.3,
+   "day": 9.3,
+   "night": 9.4,
+   "plan": 9.1,
+   "over13": 915,
+   "over17": 21,
+   "urban": 1,
+   "first": 50,
+   "at": [
+    -63.7774,
+    44.7292
+   ]
+  },
+  {
+   "name": "Harrietsfield",
+   "pop": 976,
+   "s65": 15.5,
+   "day": 10.0,
+   "night": 12.0,
+   "plan": 12.0,
+   "over13": 86,
+   "over17": 0,
+   "urban": 1,
+   "first": 6,
+   "at": [
+    -63.6364,
+    44.5713
+   ]
+  },
+  {
+   "name": "Harrigan Cove",
+   "pop": 77,
+   "s65": 37.5,
+   "day": 12.3,
+   "night": 12.3,
+   "plan": 12.3,
+   "over13": 18,
+   "over17": 0,
+   "urban": 0,
+   "first": 33,
+   "at": [
+    -62.3001,
+    44.9215
+   ]
+  },
+  {
+   "name": "Hatchet Lake",
+   "pop": 1211,
+   "s65": 16.7,
+   "day": 9.7,
+   "night": 9.8,
+   "plan": 9.8,
+   "over13": 2,
+   "over17": 0,
+   "urban": 0,
+   "first": 52,
+   "at": [
+    -63.7229,
+    44.5659
+   ]
+  },
+  {
+   "name": "Head of Chezzetcook",
+   "pop": 443,
+   "s65": 20.2,
+   "day": 5.3,
+   "night": 9.8,
+   "plan": 9.8,
+   "over13": 1,
+   "over17": 0,
+   "urban": 0,
+   "first": 23,
+   "at": [
+    -63.2443,
+    44.7481
+   ]
+  },
+  {
+   "name": "Head of Jeddore",
+   "pop": 566,
+   "s65": 21.8,
+   "day": 10.8,
+   "night": 14.0,
+   "plan": 14.0,
+   "over13": 342,
+   "over17": 9,
+   "urban": 0,
+   "first": 26,
+   "at": [
+    -63.0665,
+    44.77
+   ]
+  },
+  {
+   "name": "Head of St Margarets Bay",
+   "pop": 1317,
+   "s65": 27.3,
+   "day": 9.6,
+   "night": 14.1,
+   "plan": 14.1,
+   "over13": 895,
+   "over17": 89,
+   "urban": 1,
+   "first": 65,
+   "at": [
+    -63.9086,
+    44.6804
+   ]
+  },
+  {
+   "name": "Herring Cove",
+   "pop": 2027,
+   "s65": 20.2,
+   "day": 5.1,
+   "night": 9.4,
+   "plan": 9.4,
+   "over13": 1,
+   "over17": 0,
+   "urban": 1,
+   "first": 60,
+   "at": [
+    -63.569,
+    44.5722
+   ]
+  },
+  {
+   "name": "Hubbards",
+   "pop": 521,
+   "s65": 30.2,
+   "day": 11.3,
+   "night": 15.8,
+   "plan": 15.8,
+   "over13": 521,
+   "over17": 19,
+   "urban": 1,
+   "first": 56,
+   "at": [
+    -64.0531,
+    44.6375
+   ]
+  },
+  {
+   "name": "Hubley",
+   "pop": 2324,
+   "s65": 14.5,
+   "day": 12.1,
+   "night": 15.8,
+   "plan": 15.8,
+   "over13": 2044,
+   "over17": 650,
+   "urban": 0,
+   "first": 58,
+   "at": [
+    -63.808,
+    44.6681
+   ]
+  },
+  {
+   "name": "Indian Harbour",
+   "pop": 254,
+   "s65": 30.6,
+   "day": 17.5,
+   "night": 17.5,
+   "plan": 17.5,
+   "over13": 254,
+   "over17": 135,
+   "urban": 0,
+   "first": 55,
+   "at": [
+    -63.9388,
+    44.5226
+   ]
+  },
+  {
+   "name": "Ingramport",
+   "pop": 177,
+   "s65": 25.4,
+   "day": 5.7,
+   "night": 10.2,
+   "plan": 10.2,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 56,
+   "at": [
+    -63.9682,
+    44.6622
+   ]
+  },
+  {
+   "name": "Ketch Harbour",
+   "pop": 363,
+   "s65": 16.0,
+   "day": 12.3,
+   "night": 16.8,
+   "plan": 16.8,
+   "over13": 363,
+   "over17": 42,
+   "urban": 0,
+   "first": 60,
+   "at": [
+    -63.5541,
+    44.4895
+   ]
+  },
+  {
+   "name": "Kinsac",
+   "pop": 193,
+   "s65": 11.5,
+   "day": 11.0,
+   "night": 11.0,
+   "plan": 11.0,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 48,
+   "at": [
+    -63.6596,
+    44.8412
+   ]
+  },
+  {
+   "name": "Lake Charlotte",
+   "pop": 203,
+   "s65": 30.3,
+   "day": 12.9,
+   "night": 12.9,
+   "plan": 12.9,
+   "over13": 101,
+   "over17": 9,
+   "urban": 0,
+   "first": 26,
+   "at": [
+    -62.952,
+    44.7699
+   ]
+  },
+  {
+   "name": "Lake Echo",
+   "pop": 2740,
+   "s65": 17.8,
+   "day": 10.2,
+   "night": 10.2,
+   "plan": 10.2,
+   "over13": 151,
+   "over17": 0,
+   "urban": 1,
+   "first": 21,
+   "at": [
+    -63.3886,
+    44.736
+   ]
+  },
+  {
+   "name": "Lake Egmont",
+   "pop": 115,
+   "s65": 16.9,
+   "day": 15.7,
+   "night": 15.7,
+   "plan": 15.7,
+   "over13": 100,
+   "over17": 29,
+   "urban": 0,
+   "first": 35,
+   "at": [
+    -63.3039,
+    44.9908
+   ]
+  },
+  {
+   "name": "Lake Loon",
+   "pop": 1052,
+   "s65": 22.2,
+   "day": 5.5,
+   "night": 5.5,
+   "plan": 5.5,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 18,
+   "at": [
+    -63.4986,
+    44.7064
+   ]
+  },
+  {
+   "name": "Lakeside",
+   "pop": 1094,
+   "s65": 15.4,
+   "day": 4.7,
+   "night": 4.7,
+   "plan": 4.7,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 58,
+   "at": [
+    -63.7022,
+    44.6368
+   ]
+  },
+  {
+   "name": "Lakeview",
+   "pop": 404,
+   "s65": 22.3,
+   "day": 11.6,
+   "night": 11.6,
+   "plan": 11.6,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 9,
+   "at": [
+    -63.629,
+    44.767
+   ]
+  },
+  {
+   "name": "Lantz",
+   "pop": 130,
+   "s65": 17.5,
+   "day": 10.8,
+   "night": 10.8,
+   "plan": 10.8,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 40,
+   "at": [
+    -63.4736,
+    44.976
+   ]
+  },
+  {
+   "name": "Lawrencetown",
+   "pop": 3058,
+   "s65": 17.5,
+   "day": 11.0,
+   "night": 11.0,
+   "plan": 11.0,
+   "over13": 598,
+   "over17": 0,
+   "urban": 1,
+   "first": 20,
+   "at": [
+    -63.4055,
+    44.6824
+   ]
+  },
+  {
+   "name": "Lewis Lake",
+   "pop": 508,
+   "s65": 13.9,
+   "day": 9.6,
+   "night": 14.1,
+   "plan": 14.1,
+   "over13": 358,
+   "over17": 0,
+   "urban": 0,
+   "first": 65,
+   "at": [
+    -63.8358,
+    44.6778
+   ]
+  },
+  {
+   "name": "Lower East Chezzetcook",
+   "pop": 245,
+   "s65": 19.7,
+   "day": 14.1,
+   "night": 18.6,
+   "plan": 18.6,
+   "over13": 245,
+   "over17": 170,
+   "urban": 0,
+   "first": 23,
+   "at": [
+    -63.2102,
+    44.6953
+   ]
+  },
+  {
+   "name": "Lower Prospect",
+   "pop": 107,
+   "s65": 23.9,
+   "day": 17.2,
+   "night": 21.7,
+   "plan": 21.7,
+   "over13": 107,
+   "over17": 107,
+   "urban": 1,
+   "first": 54,
+   "at": [
+    -63.7259,
+    44.4535
+   ]
+  },
+  {
+   "name": "Lower Sackville",
+   "pop": 21189,
+   "s65": 19.1,
+   "day": 6.1,
+   "night": 6.1,
+   "plan": 6.1,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 9,
+   "at": [
+    -63.6784,
+    44.7726
+   ]
+  },
+  {
+   "name": "Lower Ship Harbour",
+   "pop": 112,
+   "s65": 31.4,
+   "day": 23.5,
+   "night": 23.5,
+   "plan": 23.5,
+   "over13": 112,
+   "over17": 112,
+   "urban": 0,
+   "first": 31,
+   "at": [
+    -62.8279,
+    44.7817
+   ]
+  },
+  {
+   "name": "Lucasville",
+   "pop": 2003,
+   "s65": 13.8,
+   "day": 8.9,
+   "night": 8.9,
+   "plan": 8.9,
+   "over13": 130,
+   "over17": 0,
+   "urban": 1,
+   "first": 50,
+   "at": [
+    -63.7345,
+    44.7574
+   ]
+  },
+  {
+   "name": "McGraths Cove",
+   "pop": 72,
+   "s65": 25.4,
+   "day": 15.2,
+   "night": 19.7,
+   "plan": 19.7,
+   "over13": 72,
+   "over17": 72,
+   "urban": 0,
+   "first": 54,
+   "at": [
+    -63.8484,
+    44.5074
+   ]
+  },
+  {
+   "name": "Meaghers Grant",
+   "pop": 292,
+   "s65": 26.2,
+   "day": 10.5,
+   "night": 10.5,
+   "plan": 10.5,
+   "over13": 25,
+   "over17": 1,
+   "urban": 0,
+   "first": 36,
+   "at": [
+    -63.2368,
+    44.9346
+   ]
+  },
+  {
+   "name": "Middle Musquodoboit",
+   "pop": 420,
+   "s65": 27.4,
+   "day": 4.8,
+   "night": 4.8,
+   "plan": 4.8,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 38,
+   "at": [
+    -63.1491,
+    45.0415
+   ]
+  },
+  {
+   "name": "Middle Porters Lake",
+   "pop": 103,
+   "s65": 16.5,
+   "day": 11.7,
+   "night": 15.6,
+   "plan": 15.6,
+   "over13": 103,
+   "over17": 0,
+   "urban": 1,
+   "first": 19,
+   "at": [
+    -63.2948,
+    44.7036
+   ]
+  },
+  {
+   "name": "Middle Sackville",
+   "pop": 13420,
+   "s65": 12.4,
+   "day": 7.2,
+   "night": 7.2,
+   "plan": 7.2,
+   "over13": 262,
+   "over17": 0,
+   "urban": 1,
+   "first": 10,
+   "at": [
+    -63.7173,
+    44.7947
+   ]
+  },
+  {
+   "name": "Mineville",
+   "pop": 1061,
+   "s65": 14.6,
+   "day": 12.1,
+   "night": 12.1,
+   "plan": 12.1,
+   "over13": 86,
+   "over17": 8,
+   "urban": 0,
+   "first": 20,
+   "at": [
+    -63.3785,
+    44.699
+   ]
+  },
+  {
+   "name": "Montague Gold Mines",
+   "pop": 290,
+   "s65": 21.9,
+   "day": 8.6,
+   "night": 8.6,
+   "plan": 8.6,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 18,
+   "at": [
+    -63.5243,
+    44.7232
+   ]
+  },
+  {
+   "name": "Moser River",
+   "pop": 199,
+   "s65": 30.8,
+   "day": 10.9,
+   "night": 10.9,
+   "plan": 10.9,
+   "over13": 52,
+   "over17": 11,
+   "urban": 0,
+   "first": 29,
+   "at": [
+    -62.2605,
+    44.9833
+   ]
+  },
+  {
+   "name": "Murchyville",
+   "pop": 123,
+   "s65": 29.4,
+   "day": 15.3,
+   "night": 15.3,
+   "plan": 15.3,
+   "over13": 83,
+   "over17": 47,
+   "urban": 0,
+   "first": 38,
+   "at": [
+    -63.1257,
+    44.9862
+   ]
+  },
+  {
+   "name": "Murphy Cove",
+   "pop": 77,
+   "s65": 31.9,
+   "day": 9.1,
+   "night": 9.1,
+   "plan": 9.1,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 31,
+   "at": [
+    -62.7609,
+    44.783
+   ]
+  },
+  {
+   "name": "Mushaboom",
+   "pop": 139,
+   "s65": 34.3,
+   "day": 9.9,
+   "night": 9.9,
+   "plan": 9.9,
+   "over13": 8,
+   "over17": 0,
+   "urban": 0,
+   "first": 34,
+   "at": [
+    -62.5446,
+    44.8557
+   ]
+  },
+  {
+   "name": "Musquodoboit Harbour",
+   "pop": 1077,
+   "s65": 22.6,
+   "day": 6.2,
+   "night": 10.7,
+   "plan": 10.7,
+   "over13": 102,
+   "over17": 9,
+   "urban": 0,
+   "first": 24,
+   "at": [
+    -63.1577,
+    44.7915
+   ]
+  },
+  {
+   "name": "Myers Point",
+   "pop": 243,
+   "s65": 19.0,
+   "day": 12.5,
+   "night": 12.7,
+   "plan": 12.7,
+   "over13": 96,
+   "over17": 0,
+   "urban": 0,
+   "first": 26,
+   "at": [
+    -63.0439,
+    44.7693
+   ]
+  },
+  {
+   "name": "North Preston",
+   "pop": 777,
+   "s65": 24.9,
+   "day": 8.6,
+   "night": 8.6,
+   "plan": 8.6,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 22,
+   "at": [
+    -63.4679,
+    44.7445
+   ]
+  },
+  {
+   "name": "Oakfield",
+   "pop": 597,
+   "s65": 15.9,
+   "day": 11.4,
+   "night": 11.4,
+   "plan": 11.4,
+   "over13": 62,
+   "over17": 0,
+   "urban": 0,
+   "first": 43,
+   "at": [
+    -63.5698,
+    44.9141
+   ]
+  },
+  {
+   "name": "Ostrea Lake",
+   "pop": 439,
+   "s65": 23.2,
+   "day": 9.2,
+   "night": 11.5,
+   "plan": 11.5,
+   "over13": 125,
+   "over17": 1,
+   "urban": 0,
+   "first": 25,
+   "at": [
+    -63.0928,
+    44.7463
+   ]
+  },
+  {
+   "name": "Owls Head",
+   "pop": 52,
+   "s65": 31.1,
+   "day": 27.2,
+   "night": 27.2,
+   "plan": 27.2,
+   "over13": 52,
+   "over17": 52,
+   "urban": 0,
+   "first": 26,
+   "at": [
+    -62.8343,
+    44.7409
+   ]
+  },
+  {
+   "name": "Oyster Pond",
+   "pop": 207,
+   "s65": 27.6,
+   "day": 9.5,
+   "night": 9.5,
+   "plan": 9.5,
+   "over13": 2,
+   "over17": 0,
+   "urban": 0,
+   "first": 26,
+   "at": [
+    -63.006,
+    44.7712
+   ]
+  },
+  {
+   "name": "Peggys Cove",
+   "pop": 60,
+   "s65": 30.6,
+   "day": 19.9,
+   "night": 20.8,
+   "plan": 20.8,
+   "over13": 60,
+   "over17": 60,
+   "urban": 0,
+   "first": 55,
+   "at": [
+    -63.9156,
+    44.4937
+   ]
+  },
+  {
+   "name": "Pleasant Harbour",
+   "pop": 84,
+   "s65": 32.0,
+   "day": 11.0,
+   "night": 11.0,
+   "plan": 11.0,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 31,
+   "at": [
+    -62.7225,
+    44.7934
+   ]
+  },
+  {
+   "name": "Pleasant Point",
+   "pop": 65,
+   "s65": 23.6,
+   "day": 13.6,
+   "night": 13.6,
+   "plan": 13.6,
+   "over13": 38,
+   "over17": 1,
+   "urban": 0,
+   "first": 25,
+   "at": [
+    -63.0589,
+    44.6919
+   ]
+  },
+  {
+   "name": "Pleasant Valley",
+   "pop": 114,
+   "s65": 26.9,
+   "day": 17.9,
+   "night": 17.9,
+   "plan": 17.9,
+   "over13": 110,
+   "over17": 67,
+   "urban": 0,
+   "first": 39,
+   "at": [
+    -62.8511,
+    45.0923
+   ]
+  },
+  {
+   "name": "Popes Harbour",
+   "pop": 100,
+   "s65": 34.1,
+   "day": 10.7,
+   "night": 10.7,
+   "plan": 10.7,
+   "over13": 9,
+   "over17": 0,
+   "urban": 0,
+   "first": 30,
+   "at": [
+    -62.6484,
+    44.8102
+   ]
+  },
+  {
+   "name": "Port Dufferin",
+   "pop": 92,
+   "s65": 37.4,
+   "day": 12.1,
+   "night": 12.1,
+   "plan": 12.1,
+   "over13": 9,
+   "over17": 4,
+   "urban": 0,
+   "first": 33,
+   "at": [
+    -62.3846,
+    44.913
+   ]
+  },
+  {
+   "name": "Porters Lake",
+   "pop": 3602,
+   "s65": 17.0,
+   "day": 10.0,
+   "night": 14.4,
+   "plan": 14.4,
+   "over13": 2173,
+   "over17": 573,
+   "urban": 0,
+   "first": 23,
+   "at": [
+    -63.3171,
+    44.7472
+   ]
+  },
+  {
+   "name": "Portuguese Cove",
+   "pop": 462,
+   "s65": 21.9,
+   "day": 9.3,
+   "night": 13.8,
+   "plan": 13.8,
+   "over13": 334,
+   "over17": 20,
+   "urban": 0,
+   "first": 60,
+   "at": [
+    -63.5417,
+    44.5225
+   ]
+  },
+  {
+   "name": "Prospect",
+   "pop": 643,
+   "s65": 21.9,
+   "day": 11.7,
+   "night": 16.2,
+   "plan": 16.2,
+   "over13": 643,
+   "over17": 73,
+   "urban": 0,
+   "first": 54,
+   "at": [
+    -63.7973,
+    44.4886
+   ]
+  },
+  {
+   "name": "Prospect Bay",
+   "pop": 583,
+   "s65": 21.8,
+   "day": 7.7,
+   "night": 12.2,
+   "plan": 12.2,
+   "over13": 174,
+   "over17": 0,
+   "urban": 1,
+   "first": 54,
+   "at": [
+    -63.7854,
+    44.5098
+   ]
+  },
+  {
+   "name": "Queensland",
+   "pop": 496,
+   "s65": 28.0,
+   "day": 7.1,
+   "night": 11.6,
+   "plan": 11.6,
+   "over13": 126,
+   "over17": 45,
+   "urban": 0,
+   "first": 56,
+   "at": [
+    -64.0153,
+    44.644
+   ]
+  },
+  {
+   "name": "Sambro",
+   "pop": 342,
+   "s65": 19.1,
+   "day": 8.7,
+   "night": 13.2,
+   "plan": 13.2,
+   "over13": 214,
+   "over17": 0,
+   "urban": 0,
+   "first": 62,
+   "at": [
+    -63.6012,
+    44.4792
+   ]
+  },
+  {
+   "name": "Sambro Creek",
+   "pop": 58,
+   "s65": 21.4,
+   "day": 11.0,
+   "night": 15.5,
+   "plan": 15.5,
+   "over13": 58,
+   "over17": 0,
+   "urban": 0,
+   "first": 62,
+   "at": [
+    -63.6113,
+    44.4674
+   ]
+  },
+  {
+   "name": "Sambro Head",
+   "pop": 233,
+   "s65": 15.9,
+   "day": 10.7,
+   "night": 15.2,
+   "plan": 15.2,
+   "over13": 233,
+   "over17": 4,
+   "urban": 0,
+   "first": 62,
+   "at": [
+    -63.5822,
+    44.4834
+   ]
+  },
+  {
+   "name": "Seabright",
+   "pop": 598,
+   "s65": 28.7,
+   "day": 9.3,
+   "night": 9.3,
+   "plan": 9.3,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 55,
+   "at": [
+    -63.9273,
+    44.6108
+   ]
+  },
+  {
+   "name": "Seaforth",
+   "pop": 383,
+   "s65": 20.6,
+   "day": 14.0,
+   "night": 15.3,
+   "plan": 15.3,
+   "over13": 347,
+   "over17": 5,
+   "urban": 0,
+   "first": 19,
+   "at": [
+    -63.2677,
+    44.6604
+   ]
+  },
+  {
+   "name": "Shad Bay",
+   "pop": 512,
+   "s65": 18.3,
+   "day": 4.5,
+   "night": 9.0,
+   "plan": 9.0,
+   "over13": 2,
+   "over17": 0,
+   "urban": 0,
+   "first": 54,
+   "at": [
+    -63.784,
+    44.5249
+   ]
+  },
+  {
+   "name": "Shearwater",
+   "pop": 971,
+   "s65": 2.2,
+   "day": 8.1,
+   "night": 8.1,
+   "plan": 8.1,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 15,
+   "at": [
+    -63.5199,
+    44.6329
+   ]
+  },
+  {
+   "name": "Sheet Harbour",
+   "pop": 793,
+   "s65": 33.3,
+   "day": 6.3,
+   "night": 6.3,
+   "plan": 6.3,
+   "over13": 11,
+   "over17": 0,
+   "urban": 0,
+   "first": 28,
+   "at": [
+    -62.5322,
+    44.9242
+   ]
+  },
+  {
+   "name": "Sheet Harbour Passage",
+   "pop": 60,
+   "s65": 37.8,
+   "day": 14.2,
+   "night": 14.2,
+   "plan": 14.2,
+   "over13": 42,
+   "over17": 0,
+   "urban": 0,
+   "first": 28,
+   "at": [
+    -62.4535,
+    44.8599
+   ]
+  },
+  {
+   "name": "Ship Harbour",
+   "pop": 190,
+   "s65": 31.6,
+   "day": 18.1,
+   "night": 18.1,
+   "plan": 18.1,
+   "over13": 190,
+   "over17": 122,
+   "urban": 0,
+   "first": 31,
+   "at": [
+    -62.8755,
+    44.8043
+   ]
+  },
+  {
+   "name": "Smiths Settlement",
+   "pop": 91,
+   "s65": 20.0,
+   "day": 6.9,
+   "night": 11.4,
+   "plan": 11.4,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 24,
+   "at": [
+    -63.1034,
+    44.7859
+   ]
+  },
+  {
+   "name": "Sober Island",
+   "pop": 75,
+   "s65": 38.4,
+   "day": 15.3,
+   "night": 15.3,
+   "plan": 15.3,
+   "over13": 74,
+   "over17": 11,
+   "urban": 0,
+   "first": 28,
+   "at": [
+    -62.4658,
+    44.8467
+   ]
+  },
+  {
+   "name": "Spry Bay",
+   "pop": 97,
+   "s65": 34.0,
+   "day": 17.4,
+   "night": 17.4,
+   "plan": 17.4,
+   "over13": 97,
+   "over17": 26,
+   "urban": 0,
+   "first": 34,
+   "at": [
+    -62.5965,
+    44.837
+   ]
+  },
+  {
+   "name": "Spry Harbour",
+   "pop": 85,
+   "s65": 34.5,
+   "day": 14.2,
+   "night": 14.2,
+   "plan": 14.2,
+   "over13": 78,
+   "over17": 0,
+   "urban": 0,
+   "first": 30,
+   "at": [
+    -62.6221,
+    44.8349
+   ]
+  },
+  {
+   "name": "Stillwater Lake",
+   "pop": 2347,
+   "s65": 10.1,
+   "day": 9.7,
+   "night": 12.9,
+   "plan": 12.9,
+   "over13": 1145,
+   "over17": 0,
+   "urban": 1,
+   "first": 50,
+   "at": [
+    -63.8309,
+    44.6971
+   ]
+  },
+  {
+   "name": "Tangier",
+   "pop": 90,
+   "s65": 31.6,
+   "day": 9.5,
+   "night": 9.5,
+   "plan": 9.5,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 30,
+   "at": [
+    -62.6872,
+    44.8023
+   ]
+  },
+  {
+   "name": "Tantallon",
+   "pop": 838,
+   "s65": 25.1,
+   "day": 9.7,
+   "night": 13.9,
+   "plan": 13.9,
+   "over13": 710,
+   "over17": 0,
+   "urban": 0,
+   "first": 65,
+   "at": [
+    -63.9007,
+    44.6615
+   ]
+  },
+  {
+   "name": "Terence Bay",
+   "pop": 757,
+   "s65": 23.5,
+   "day": 13.1,
+   "night": 17.6,
+   "plan": 17.6,
+   "over13": 739,
+   "over17": 460,
+   "urban": 1,
+   "first": 54,
+   "at": [
+    -63.7238,
+    44.4769
+   ]
+  },
+  {
+   "name": "Three Fathom Harbour",
+   "pop": 235,
+   "s65": 22.7,
+   "day": 11.5,
+   "night": 11.5,
+   "plan": 11.5,
+   "over13": 15,
+   "over17": 0,
+   "urban": 0,
+   "first": 19,
+   "at": [
+    -63.3001,
+    44.6486
+   ]
+  },
+  {
+   "name": "Timberlea",
+   "pop": 7421,
+   "s65": 11.5,
+   "day": 8.3,
+   "night": 8.5,
+   "plan": 8.5,
+   "over13": 247,
+   "over17": 0,
+   "urban": 1,
+   "first": 58,
+   "at": [
+    -63.7378,
+    44.6541
+   ]
+  },
+  {
+   "name": "Upper Hammonds Plains",
+   "pop": 773,
+   "s65": 7.9,
+   "day": 9.6,
+   "night": 9.6,
+   "plan": 9.6,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 50,
+   "at": [
+    -63.8385,
+    44.7567
+   ]
+  },
+  {
+   "name": "Upper Lakeville",
+   "pop": 124,
+   "s65": 31.9,
+   "day": 14.1,
+   "night": 14.1,
+   "plan": 14.1,
+   "over13": 87,
+   "over17": 2,
+   "urban": 0,
+   "first": 26,
+   "at": [
+    -62.9594,
+    44.7872
+   ]
+  },
+  {
+   "name": "Upper Musquodoboit",
+   "pop": 229,
+   "s65": 27.6,
+   "day": 10.1,
+   "night": 10.1,
+   "plan": 10.1,
+   "over13": 26,
+   "over17": 5,
+   "urban": 0,
+   "first": 39,
+   "at": [
+    -62.9515,
+    45.1338
+   ]
+  },
+  {
+   "name": "Upper Sackville",
+   "pop": 1110,
+   "s65": 13.4,
+   "day": 5.4,
+   "night": 5.4,
+   "plan": 5.4,
+   "over13": 6,
+   "over17": 1,
+   "urban": 1,
+   "first": 11,
+   "at": [
+    -63.7627,
+    44.8176
+   ]
+  },
+  {
+   "name": "Upper Tantallon",
+   "pop": 3693,
+   "s65": 10.9,
+   "day": 7.6,
+   "night": 12.1,
+   "plan": 12.1,
+   "over13": 1100,
+   "over17": 0,
+   "urban": 0,
+   "first": 65,
+   "at": [
+    -63.8736,
+    44.7087
+   ]
+  },
+  {
+   "name": "Watt Section",
+   "pop": 220,
+   "s65": 37.5,
+   "day": 6.2,
+   "night": 6.2,
+   "plan": 6.2,
+   "over13": 0,
+   "over17": 0,
+   "urban": 0,
+   "first": 28,
+   "at": [
+    -62.4896,
+    44.9071
+   ]
+  },
+  {
+   "name": "Waverley",
+   "pop": 2248,
+   "s65": 20.2,
+   "day": 10.5,
+   "night": 10.5,
+   "plan": 10.5,
+   "over13": 116,
+   "over17": 0,
+   "urban": 0,
+   "first": 41,
+   "at": [
+    -63.5822,
+    44.7703
+   ]
+  },
+  {
+   "name": "Wellington",
+   "pop": 1595,
+   "s65": 16.3,
+   "day": 10.6,
+   "night": 10.6,
+   "plan": 10.6,
+   "over13": 158,
+   "over17": 51,
+   "urban": 1,
+   "first": 42,
+   "at": [
+    -63.6131,
+    44.865
+   ]
+  },
+  {
+   "name": "West Chezzetcook",
+   "pop": 1063,
+   "s65": 20.2,
+   "day": 7.9,
+   "night": 12.4,
+   "plan": 12.4,
+   "over13": 401,
+   "over17": 0,
+   "urban": 1,
+   "first": 23,
+   "at": [
+    -63.2718,
+    44.7202
+   ]
+  },
+  {
+   "name": "West Dover",
+   "pop": 186,
+   "s65": 29.7,
+   "day": 16.3,
+   "night": 20.8,
+   "plan": 20.8,
+   "over13": 186,
+   "over17": 186,
+   "urban": 0,
+   "first": 54,
+   "at": [
+    -63.8788,
+    44.4994
+   ]
+  },
+  {
+   "name": "West Jeddore",
+   "pop": 179,
+   "s65": 23.1,
+   "day": 15.5,
+   "night": 15.5,
+   "plan": 15.5,
+   "over13": 159,
+   "over17": 38,
+   "urban": 0,
+   "first": 25,
+   "at": [
+    -63.027,
+    44.722
+   ]
+  },
+  {
+   "name": "West Pennant",
+   "pop": 189,
+   "s65": 21.7,
+   "day": 11.8,
+   "night": 16.3,
+   "plan": 16.3,
+   "over13": 189,
+   "over17": 30,
+   "urban": 0,
+   "first": 62,
+   "at": [
+    -63.6456,
+    44.4713
+   ]
+  },
+  {
+   "name": "West Petpeswick",
+   "pop": 238,
+   "s65": 20.6,
+   "day": 11.6,
+   "night": 16.1,
+   "plan": 16.1,
+   "over13": 198,
+   "over17": 91,
+   "urban": 0,
+   "first": 24,
+   "at": [
+    -63.1665,
+    44.7541
+   ]
+  },
+  {
+   "name": "West Porters Lake",
+   "pop": 797,
+   "s65": 16.9,
+   "day": 13.5,
+   "night": 13.8,
+   "plan": 13.8,
+   "over13": 542,
+   "over17": 2,
+   "urban": 1,
+   "first": 19,
+   "at": [
+    -63.31,
+    44.6837
+   ]
+  },
+  {
+   "name": "West Quoddy",
+   "pop": 86,
+   "s65": 38.2,
+   "day": 11.4,
+   "night": 11.4,
+   "plan": 11.4,
+   "over13": 30,
+   "over17": 0,
+   "urban": 0,
+   "first": 33,
+   "at": [
+    -62.3494,
+    44.9069
+   ]
+  },
+  {
+   "name": "Westphal",
+   "pop": 4575,
+   "s65": 15.9,
+   "day": 5.7,
+   "night": 5.7,
+   "plan": 5.7,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 18,
+   "at": [
+    -63.4813,
+    44.6938
+   ]
+  },
+  {
+   "name": "Whites Lake",
+   "pop": 1428,
+   "s65": 17.3,
+   "day": 6.5,
+   "night": 11.0,
+   "plan": 11.0,
+   "over13": 35,
+   "over17": 0,
+   "urban": 0,
+   "first": 54,
+   "at": [
+    -63.7535,
+    44.5276
+   ]
+  },
+  {
+   "name": "Williamswood",
+   "pop": 1507,
+   "s65": 15.6,
+   "day": 5.3,
+   "night": 9.8,
+   "plan": 9.8,
+   "over13": 29,
+   "over17": 0,
+   "urban": 0,
+   "first": 62,
+   "at": [
+    -63.6384,
+    44.5188
+   ]
+  },
+  {
+   "name": "Windsor Junction",
+   "pop": 1742,
+   "s65": 12.5,
+   "day": 9.6,
+   "night": 9.6,
+   "plan": 9.6,
+   "over13": 0,
+   "over17": 0,
+   "urban": 1,
+   "first": 45,
+   "at": [
+    -63.6478,
+    44.7919
+   ]
+  },
+  {
+   "name": "Wyses Corner",
+   "pop": 84,
+   "s65": 18.8,
+   "day": 15.8,
+   "night": 15.8,
+   "plan": 15.8,
+   "over13": 82,
+   "over17": 7,
+   "urban": 0,
+   "first": 36,
+   "at": [
+    -63.2947,
+    44.959
+   ]
+  }
+ ],
+ "worst_night": [
+  [
+   "Terence Bay",
+   17.6,
+   757
+  ],
+  [
+   "Prospect",
+   16.2,
+   643
+  ],
+  [
+   "Hubbards",
+   15.8,
+   521
+  ],
+  [
+   "Hubley",
+   15.8,
+   2324
+  ],
+  [
+   "Boutiliers Point",
+   14.5,
+   866
+  ],
+  [
+   "Porters Lake",
+   14.4,
+   3602
+  ],
+  [
+   "Hacketts Cove",
+   14.2,
+   504
+  ],
+  [
+   "Head of St Margarets Bay",
+   14.1,
+   1317
+  ],
+  [
+   "Lewis Lake",
+   14.1,
+   508
+  ],
+  [
+   "Head of Jeddore",
+   14.0,
+   566
+  ]
+ ],
+ "ed": {
+  "within15_day": 79.2,
+  "within15_night": 59.8,
+  "within30_day": 95.7,
+  "within30_night": 92.4,
+  "over30_day": 18837,
+  "over30_night": 33457,
+  "median_day": 10.2,
+  "median_night": 12.3,
+  "cobequid_nearest": 118860,
+  "cobequid_day": 12.4,
+  "cobequid_night": 23.5,
+  "longer_overnight": 113832,
+  "longer_avg": 11.6,
+  "where": [
+   [
+    "Bedford",
+    27888
+   ],
+   [
+    "Lower Sackville",
+    21189
+   ],
+   [
+    "Middle Sackville",
+    13420
+   ],
+   [
+    "Halifax",
+    11651
+   ],
+   [
+    "Hammonds Plains",
+    10754
+   ],
+   [
+    "Beaver Bank",
+    7249
+   ]
+  ]
+ },
+ "qeii": {
+  "dartmouth_pop": 72650,
+  "east_pop": 112104,
+  "within15": 45.4,
+  "over30": 54688,
+  "open": {
+   "dartmouth": 12.5,
+   "east": 15.6,
+   "delayed5": 0
+  },
+  "macdonald": {
+   "dartmouth": 16.2,
+   "east": 19.0,
+   "delayed5": 18911
+  },
+  "mackay": {
+   "dartmouth": 12.5,
+   "east": 15.7,
+   "delayed5": 137
+  },
+  "both": {
+   "dartmouth": 35.7,
+   "east": 37.9,
+   "delayed5": 139647
+  }
+ },
+ "checks": {
+  "prime_match": 95.2,
+  "prime_within_60s": 98.5,
+  "model_p90_urban": 348,
+  "model_p90_rural": 587,
+  "hrfe_p90_urban": 361,
+  "hrfe_p90_rural": 695
+ },
+ "sensitivity": {
+  "slower": {
+   "day": [
+    67.4,
+    94.5,
+    99.0
+   ],
+   "night": [
+    64.8,
+    91.0,
+    97.8
+   ],
+   "clock_later": 36340,
+   "clock_avg": 4.2,
+   "dec14_sooner": 10217,
+   "dec14_later": 12350,
+   "over13": 39470
+  },
+  "faster": {
+   "day": [
+    80.1,
+    98.2,
+    99.8
+   ],
+   "night": [
+    76.2,
+    95.6,
+    99.4
+   ],
+   "clock_later": 37040,
+   "clock_avg": 4.0,
+   "dec14_sooner": 10186,
+   "dec14_later": 12823,
+   "over13": 19214
+  }
+ },
+ "over13_night": 27030,
+ "over13_day": 13180,
+ "over17_night": 4935
+}

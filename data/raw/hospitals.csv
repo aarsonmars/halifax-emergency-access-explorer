@@ -1,0 +1,8 @@
+id,name,short,lon,lat,community,open_from,open_to,role,location_source,hours_source
+infirmary,QEII Halifax Infirmary,Halifax Infirmary,-63.58824,44.64646,Halifax,0,24,ed,HRM civic point 1840 Bell Rd (emergency entrance),nshealth.ca/emergency-care (stored 26 Dec 2026)
+dartmouth,Dartmouth General Hospital,Dartmouth General,-63.54762,44.65400,Dartmouth,0,24,ed,HRM civic point 325 Pleasant St,nshealth.ca/emergency-care (stored 26 Dec 2026)
+cobequid,Cobequid Community Health Centre,Cobequid,-63.65860,44.75693,Lower Sackville,7,24,ed,HRM civic point 40 Freer Lane,nshealth.ca/emergency-care (7 a.m. to midnight)
+twinoaks,Twin Oaks Memorial Hospital,Twin Oaks,-63.15833,44.78305,Musquodoboit Harbour,0,24,ed,HRM civic point 7704 Highway 7,nshealth.ca/emergency-care; physician by day and collaborative centre overnight
+truro,Colchester East Hants Health Centre,Truro,-63.3055,45.3497,Truro (outside HRM),0,24,ed,Hospital heliport CEH9 published position 45°20.98'N 63°18.33'W,nshealth.ca/emergency-care
+windsor,Hants Community Hospital,Windsor,,,Windsor (outside HRM),0,24,ed,Midpoint of Payzant Drive in the OSM road graph (address 89 Payzant Dr),nshealth.ca/emergency-care
+sherbrooke,St. Mary's Memorial Hospital,Sherbrooke,-61.98178,45.146936,Sherbrooke (outside HRM),0,24,ed,Veterans Affairs Canada memorial register entry for the hospital,nshealth.ca/emergency-care
