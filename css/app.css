@@ -164,7 +164,7 @@ h1 { font-size: clamp(1.9rem, 4vw, 3.1rem); max-width: none; }
 .leaflet-control-attribution a { color: var(--muted); }
 .leaflet-labels-pane { filter: brightness(1.15); }
 .legend { align-items: center; }
-.legend strong { color: var(--text); font-weight: 650; }
+.legend strong { color: var(--text); font-weight: 650; flex-basis: 100%; }
 .legend i.sw { width: 14px; height: 14px; border-radius: 3px; display: inline-block; flex: none; }
 .legend .mk { width: 15px; height: 15px; display: inline-block; }
 .legend .break { flex-basis: 100%; height: 0; }
