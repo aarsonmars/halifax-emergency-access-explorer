@@ -76,6 +76,7 @@ def main():
         pg.fill("#community-filter", "sambro"); ok("table filter works", 0 < rows.count() < 10, rows.count()); pg.fill("#community-filter", "")
         pg.click("[data-sort=pop]"); ok("table sorts by population", "Halifax" in rows.first.inner_text())
         ok("three headline findings", pg.locator(".finding").count() == 3); ok("ten stations ranked", pg.locator("[data-next]").count() == 10)
+        body = pg.inner_text("body"); ok("staffing baseline wording does not claim confirmation", "Modelled staffing baseline (Dec. 14, 2026)" in body and "Stations as staffed today" not in body and "today's staffing" not in body)
         ok("no unfilled values on the page", not any(x in pg.inner_text("body") for x in ("undefined", "NaN", "Infinity", "[object")))
         ok("every control has a name", pg.evaluate("[...document.querySelectorAll('button,select,input')].every(e => (e.innerText || e.getAttribute('aria-label') || e.labels?.[0]?.innerText || '').trim())"))
         ok("title, description, canonical and site name are set", pg.title() == "Halifax Emergency Access Explorer" and pg.locator("link[rel=canonical]").count() == 1 and pg.get_attribute("meta[property='og:site_name']", "content") == "Sagar Bhandari")

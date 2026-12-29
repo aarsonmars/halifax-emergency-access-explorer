@@ -10,7 +10,7 @@ const TIMES = {
   late: { label: "midnight to 7 a.m.", night: true, late: true },
 };
 const PRESETS = {
-  today: { label: "Stations as staffed today", change: {} },
+  today: { label: "Modelled staffing baseline (Dec. 14, 2026)", change: {} },
   before: { label: "Before 14 December: Station 65 had the 24/7 crew", change: { 50: "weekday", 65: "crew24" } },
   plan: { label: "West Bedford Station 1 opens (expected Feb–Mar 2027)", change: { 1: "crew24" } },
   keep: { label: "West Bedford opens and Station 65 gets its 24/7 crew back", change: { 65: "crew24", 1: "crew24" } },
@@ -129,7 +129,7 @@ function drawLegend() {
   const v = state.view; let a = "";
   if (v === "crew") a = `<strong>Minutes from 911 call to first crew, ${cur.time.label}</strong>` + ["Within 8", "8 to 13", "13 to 17.5", "Over 17.5"].map((t, i) => sw(BAND[i], t)).join("");
   if (v === "added") a = "<strong>Extra wait on nights and weekends compared with weekday daytime</strong>" + ADDED.labels.map((t, i) => sw(ADDED.colors[i], t)).join("");
-  if (v === "change") a = `<strong>Change from today's staffing, ${cur.time.label}</strong>` + CHANGE.labels.map((t, i) => sw(CHANGE.colors[i], t)).join("");
+  if (v === "change") a = `<strong>Change from the modelled baseline, ${cur.time.label}</strong>` + CHANGE.labels.map((t, i) => sw(CHANGE.colors[i], t)).join("");
   if (v === "er") a = `<strong>Drive to the nearest open emergency department, ${cur.time.label}</strong>` + DRIVE.labels.map((t, i) => sw(DRIVE.colors[i], t)).join("");
   if (v === "qeii") a = "<strong>Drive to the QEII Halifax Infirmary</strong>" + DRIVE.labels.map((t, i) => sw(DRIVE.colors[i], t)).join("");
   const m = ["er", "qeii"].includes(v) ? `<span>${svg("er", 15)}Emergency department</span>`
@@ -193,7 +193,7 @@ function drawPlace() {
       ${active() && state.view === "change" ? outcome("h3") : `<div class="stat-grid"><div class="stat"><strong>${near(first(cur.day))}</strong><span>residents it reaches first, weekday daytime</span></div>
       <div class="stat"><strong>${near(first(cur.night))}</strong><span>residents it reaches first, nights and weekends</span></div></div>`}
       <label class="field" for="st-model">Test different staffing</label>
-      <select id="st-model">${["crew24", "weekday", "volunteer", "closed"].map((x) => `<option value="${x}" ${x === m ? "selected" : ""}>${MODELS[x]}${x === st.staffing ? " (today)" : ""}</option>`).join("")}</select>
+      <select id="st-model">${["crew24", "weekday", "volunteer", "closed"].map((x) => `<option value="${x}" ${x === m ? "selected" : ""}>${MODELS[x]}${x === st.staffing ? " (baseline)" : ""}</option>`).join("")}</select>
       <p class="small">Staffing source: ${esc(st.source)}.</p>
       <button class="ghost" id="clear-sel">Back to the whole region</button>`;
     $("#st-model").addEventListener("change", (e) => {
@@ -234,7 +234,7 @@ function drawPlace() {
 function outcome(tag = "h2") {
   const c = Model.compare(cur.today.A, cur.now.A), when = cur.time.label;
   if (c.sooner < 50 && c.later < 50) return `<${tag}>No real change on ${when}</${tag}><p>${state.time === "day" && state.preset === "before" ? "Both stations have a crew on weekdays either way, so the 14 December change only shows on nights and weekends." : "Nobody's modelled wait changes by a minute or more."}</p>`;
-  return `<${tag}>Effect on ${when}</${tag}><p>Compared with today's staffing, counting changes of a minute or more.</p>
+  return `<${tag}>Effect on ${when}</${tag}><p>Compared with the modelled baseline, counting changes of a minute or more.</p>
     <div class="stat-grid"><div class="stat sooner"><strong>${near(c.sooner)}</strong><span>residents reached sooner${c.sooner ? `, by ${c.soonerAvg.toFixed(1)} min on average` : ""}</span></div>
     <div class="stat later"><strong>${near(c.later)}</strong><span>residents reached later${c.later ? `, by ${c.laterAvg.toFixed(1)} min on average` : ""}</span></div></div>
     ${c.sooner >= 50 ? `<p><b>Sooner:</b> ${listTop(c.soonerWhere)}</p>` : ""}${c.later >= 50 ? `<p><b>Later:</b> ${listTop(c.laterWhere)}</p>` : ""}`;
@@ -292,7 +292,7 @@ function drawFindings() {
   const c = res.clock, p = res.scenarios.dec14, e = res.ed, f = app.meta.fires;
   const items = [
     [`${near(c.later)} <small>people wait longer after hours</small>`, `Seven stations have a crew only on weekdays from 7:00 to 5:30. The rest of the week, volunteers travel to the station first, which adds about ${c.later_avg.toFixed(0)} minutes for these residents. That covers ${Math.round(f.off_hours_share_of_week)}% of the week, and ${Math.round(100 * f.off_hours / f.total)}% of the ${nf.format(f.total)} fires in HRFE's public log since 2019.`, "See where", () => { state.view = "added"; state.sel = null; render(); flyHome(); }],
-    [`${near(p.sooner)} sooner, ${near(p.later)} later <small>on nights and weekends</small>`, `On 14 December 2026 the 24/7 crew moved from Station 65 in Upper Tantallon to Station 50 in Hammonds Plains. By resident count, more people lose than gain on nights and weekends; for those reached later, mainly around Upper Tantallon, the wait grows by about ${p.later_avg.toFixed(1)} minutes. HRFE points to higher density and call volume around Station 50 and a strong volunteer group at Station 65.`, "See the before", () => setPreset("before")],
+    [`${near(p.sooner)} sooner, ${near(p.later)} later <small>on nights and weekends</small>`, `Under the modelled Dec. 14, 2026 baseline, the scheduled 24/7 crew move takes the crew from Station 65 in Upper Tantallon to Station 50 in Hammonds Plains. By resident count, more people lose than gain on nights and weekends; for those reached later, mainly around Upper Tantallon, the wait grows by about ${p.later_avg.toFixed(1)} minutes. HRFE points to higher density and call volume around Station 50 and a strong volunteer group at Station 65.`, "See the before", () => setPreset("before")],
     [`${near(e.longer_overnight)} <small>people have a longer drive to an ER after midnight</small>`, `Cobequid's emergency department in Lower Sackville is open from 7 a.m. to midnight. Overnight, these residents drive ${e.longer_avg.toFixed(0)} minutes further on average, mostly to Halifax or Dartmouth. Bedford and Sackville are affected most.`, "Show overnight ERs", () => { state.view = "er"; state.time = "late"; state.sel = null; render(); fly([44.75, -63.66], 11); }],
   ];
   $("#findings").innerHTML = items.map((x, i) => `<article class="finding"><div class="number">${x[0]}</div><p>${x[1]}</p><button class="ghost" data-f="${i}">${x[2]}</button></article>`).join("");
@@ -301,7 +301,7 @@ function drawFindings() {
 
 function drawNext() {
   const r = res.next_station.slice(0, 10), max = r[0].minutes, up = res.next_station.find((x) => x.id === 65);
-  $("#next-intro").textContent = `HRFE has been converting stations one at a time: Middle Musquodoboit in 2024, Upper Tantallon in 2025, Hammonds Plains in December 2026. This ranks what each further conversion would save on nights and weekends once West Bedford Station 1 opens. The top of the list is Station 65, which just lost its 24/7 crew.`;
+  $("#next-intro").textContent = `HRFE has been converting stations one at a time: Middle Musquodoboit in 2024, Upper Tantallon in 2025, Hammonds Plains scheduled for December 2026. This ranks what each further conversion would save on nights and weekends once West Bedford Station 1 opens. The top of the list is Station 65, which is scheduled to lose its 24/7 crew under the modelled baseline.`;
   $("#next-chart").innerHTML = r.map((x) => `<div class="bar-row"><div class="bar-label"><button data-next="${x.id}">Station ${x.id}, ${esc(x.name)}</button><small>${x.staffing === "weekday" ? "weekday crew" : "volunteers"}</small></div>
     <div class="bar-track"><div class="bar-fill" style="width:${(100 * x.minutes / max).toFixed(1)}%"></div></div>
     <div class="bar-value">${near(x.sooner)} people, ${x.avg.toFixed(1)} min sooner each</div></div>`).join("");
@@ -360,7 +360,7 @@ function drawMethods() {
   const m = app.meta;
   const items = [
     ["What the minutes include", `Call handling (90 seconds), leaving the station (90 seconds for a crew on duty, 6 minutes for volunteers) and the drive. The first two are council's target times, not measurements, and HRFE does not always meet them. A volunteer who lives next door or is away at work would change the result.`],
-    ["Who staffs each station", `HRFE's 2024 Standards of Cover lists every station's model: 22 with a crew around the clock, 7 with a weekday crew, 22 with volunteers. Later conversions come from HRFE budgets. The 24/7 crew moved from Station 65 to Station 50 on 14 December 2026, as reported after a meeting with HRFE; this page treats that move as in effect. West Bedford Station 1's building was due for handover on 17 December 2026, with career staffing expected in February or March 2027, modelled here as a 24/7 crew.`],
+    ["Who staffs each station", `HRFE's 2024 Standards of Cover lists every station's model: 22 with a crew around the clock, 7 with a weekday crew, 22 with volunteers. Later conversions come from HRFE budgets. Station 50 was scheduled to receive the 24/7 crew from Station 65 on 14 December 2026, as reported after a meeting with HRFE; no independent confirmation was found as of 29 December 2026, so this page treats that scheduled move as the modelled baseline. West Bedford Station 1's building was due for handover on 17 December 2026, with career staffing expected in February or March 2027, modelled here as a 24/7 crew.`],
     ["Where people live", `Each census block's 2021 population is spread over its civic addresses (${nf.format(m.addresses)} points), then grouped into ${nf.format(m.hexes)} small hexagons. That keeps rural residents on their roads instead of smearing them across forest. HRM has grown since 2021, especially in West Bedford, so counts there are low.`],
     ["How drives are timed", `Shortest paths on OpenStreetMap roads from September 2026, using posted limits where mapped. Trucks average 70% of the limit on local streets and up to 100% on highways. General traffic, used for hospital drives, is 15% slower. Congestion, weather and road work are not modelled.`],
     ["Which hospitals count", `The Infirmary, Dartmouth General, Cobequid and Twin Oaks in Musquodoboit Harbour, plus Truro, Windsor and Sherbrooke for the edges of HRM. Twin Oaks is staffed by nurses and paramedics overnight and sometimes closes. Sheet Harbour and Middle Musquodoboit have urgent treatment centres, which are not counted. The IWK, for children, is close to the Infirmary.`],

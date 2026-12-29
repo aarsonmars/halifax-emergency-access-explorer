@@ -9,7 +9,7 @@ This replaces the original brief. It was revised before the build, then updated 
 
 Halifax does not have one fire coverage map. It has two. Twenty-two stations have a crew around the clock, seven have a crew only on weekdays from 7:00 to 5:30, and 22 rely on volunteers who travel to the station first. A drive-time map treats all 51 as equal and hides the largest difference in the system: about 4.5 minutes of turnout.
 
-HRFE is also changing the network now. On 14 December 2026 the 24/7 crew moved from Station 65 to Station 50 (scheduled date reported 27 Nov 2026; treated as in effect), and West Bedford Station 1 is expected to be staffed in February–March 2027. That gives the scenario tools a real decision to test.
+HRFE is also changing the network now. Station 50 was scheduled to receive the 24/7 crew from Station 65 on 14 December 2026 (reported 27 Nov 2026; treated as the modelled baseline, not independently confirmed), and West Bedford Station 1 is expected to be staffed in February–March 2027. That gives the scenario tools a real decision to test.
 
 ## What changed from the brief
 
